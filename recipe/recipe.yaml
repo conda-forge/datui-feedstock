@@ -1,5 +1,5 @@
 context:
-  version: "0.4.15"
+  version: "0.5.0"
 
 package:
   name: datui
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/derekwisong/datui/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5e0706da6cfcff04822cad1b8b6335ad8105975be9246565695763d76f4633f7
+  sha256: b8bcfafd585fe6f2c803ad0454788a0bd13100be1548c1512a4c8659e78c2fad
 
 build:
   number: 0
@@ -31,7 +31,7 @@ requirements:
     - ${{ compiler('rust') }}
     - cargo-bundle-licenses
     - cargo-auditable
-    - pkg-config
+    - pkgconf
   host:
     - fontconfig
     - freetype
